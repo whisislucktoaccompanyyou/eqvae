@@ -1,0 +1,54 @@
+# Python and development caches
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+
+# Model weights, arrays, and interrupted downloads
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.npy
+*.npz
+*.part
+*.log
+*.pid
+*.lock
+
+# Datasets and experiment outputs
+data/
+datasets/
+results/
+samples/
+logs/
+checkpoints/
+pretrained_models/
+features/
+wandb/
+lightning_logs/
+
+# Downloaded dependencies and local reproduction artifacts
+/reproduction/assets/
+/reproduction/sources/
+/reproduction/python/
+/reproduction/inductor/
+/reproduction/matplotlib/
+/reproduction/ppt_assets/
+/reproduction/experiment_plan.md
+/reproduction_report.md

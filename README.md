@@ -122,6 +122,10 @@ This script generates a folder of 50k samples as well as a .npz file and directl
 
 
 
+### Local reproduction scripts
+
+Additional scripts for reproducing Tables 1–2 and Figure 5 are available in [reproduction](./reproduction/README.md), including setup instructions for external source code, weights, and local paths.
+
 ### Acknowledgement
 
 This code is mainly built upon [LDM](https://github.com/CompVis/latent-diffusion) and [fastDiT](https://github.com/chuanyangjin/fast-DiT). 
